@@ -1,0 +1,16 @@
+{
+  "name": "Dragonfly.cv · Code Fauna",
+  "short_name": "Dragonfly.cv",
+  "start_url": "/dragonfly-cv/",
+  "scope": "/dragonfly-cv/",
+  "display": "standalone",
+  "background_color": "#f3ead2",
+  "theme_color": "#f3ead2",
+  "icons": [
+    {
+      "src": "img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
