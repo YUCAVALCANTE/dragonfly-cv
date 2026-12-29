@@ -1,0 +1,793 @@
+{
+ "slug": "dragonfly-cv",
+ "nome": "Dragonfly.cv",
+ "base": "Dragonfly",
+ "sufixo": ".cv",
+ "slogan": "See it. Judge it. Steer it.",
+ "slogan_par": {
+  "pt": "Veja. Decida. Conduza.",
+  "en": "See it. Judge it. Steer it."
+ },
+ "versao_css": 1,
+ "widget": {
+  "tipo": "terminal",
+  "titulo": {
+   "pt": "",
+   "en": ""
+  },
+  "linhas": []
+ },
+ "situacao": {
+  "pt": "Próxima leva da Code Fauna, ainda sem número",
+  "en": "Next batch of Code Fauna, no number yet"
+ },
+ "esquema": "light",
+ "cores": {
+  "fundo": "#f3ead2"
+ },
+ "nivel": "Intermediário",
+ "fontes": {
+  "google": "family=Lilita+One&family=Cabin:wght@400;500;700&family=JetBrains+Mono:wght@400;600;700"
+ },
+ "capa_txt": "Um jogo para aprender visão computacional e robótica: OpenCV, YOLO, PID e SLAM.",
+ "seo": {
+  "titulo": {
+   "pt": "Curso de visão computacional e robótica grátis em jogo: OpenCV, YOLO, PID e SLAM · Dragonfly.cv",
+   "en": "Free computer vision and robotics course as a game: OpenCV, YOLO, PID and SLAM · Dragonfly.cv"
+  },
+  "desc": {
+   "pt": "Ementa de um jogo grátis para aprender visão computacional e robótica em Python: OpenCV, Canny, Otsu, detecção de objetos com YOLO, filtro de Kalman, controle PID, SLAM e A*. Em desenho, em português e inglês.",
+   "en": "Syllabus of a free game to learn computer vision and robotics in Python: OpenCV, Canny, Otsu, object detection with YOLO, Kalman filter, PID control, SLAM and A*. In design, in Portuguese and English."
+  },
+  "ensina": [
+   "visão computacional",
+   "computer vision",
+   "OpenCV",
+   "limiar de Otsu e adaptativo",
+   "Canny",
+   "calibração de câmera",
+   "YOLO",
+   "RF-DETR",
+   "IoU, NMS e mAP",
+   "rastreamento de objetos",
+   "controle PID",
+   "filtro de Kalman",
+   "SLAM",
+   "A*",
+   "ROS 2",
+   "drones"
+  ]
+ },
+ "hero": {
+  "botao": {
+   "pt": "Ver a ementa",
+   "en": "See the syllabus"
+  },
+  "kicker": {
+   "pt": "Visão computacional e robótica",
+   "en": "Computer vision and robotics"
+  },
+  "lead": {
+   "pt": "Na Oficina Corda, brinquedos de lata ganham olhos. Com a libélula Dragonfly, você transforma imagem em decisão e decisão em movimento, usando OpenCV, YOLO, PID e SLAM.",
+   "en": "At the Wind-Up Workshop, tin toys are given eyes. With Dragonfly, you turn images into decisions and decisions into motion, using OpenCV, YOLO, PID and SLAM."
+  }
+ },
+ "sobre": {
+  "texto": {
+   "pt": "Dragonfly.cv é um jogo para aprender visão computacional e robótica em Python: OpenCV, detecção de objetos com YOLO, filtro de Kalman, controle PID, SLAM e A*. É o que faz uma máquina ver, decidir e se mover. Nenhum robô ou câmera é necessário.",
+   "en": "Dragonfly.cv is a game to learn computer vision and robotics in Python: OpenCV, object detection with YOLO, Kalman filter, PID control, SLAM and A*. It is what makes a machine see, decide and move. No robot or camera is needed."
+  },
+  "publico": {
+   "pt": "Quem já programa em Python e quer ver o código agir no mundo, estudantes de computação, mecatrônica e engenharia, e curiosos por drones e robôs. Pede Python básico, com listas, funções e laços.",
+   "en": "Anyone who already codes in Python and wants to see code act in the world, students of computing, mechatronics and engineering, and people curious about drones and robots. It asks for basic Python, with lists, functions and loops."
+  },
+  "lugar": {
+   "pt": "Trilha sugerida: Inteligência artificial. Combina com Firefly.ino, que ensina a eletrônica do robô, e com Axolotl.dl, que explica as redes neurais por dentro.",
+   "en": "Suggested track: Artificial intelligence. It pairs with Firefly.ino, which teaches the robot’s electronics, and with Axolotl.dl, which explains neural networks from the inside."
+  }
+ },
+ "jornada": {
+  "titulo": {
+   "pt": "O jardim, sobre trilhos de lata",
+   "en": "The garden, on tin rails"
+  },
+  "texto": {
+   "pt": "O mesmo robô recebe uma peça nova a cada parada: primeiro os olhos, depois os nomes, a corda e o jardim inteiro.",
+   "en": "The same robot gets a new part at every stop: first the eyes, then the names, the wind-up key and the whole garden."
+  },
+  "toque": {
+   "pt": "Toque numa parada",
+   "en": "Tap a stop"
+  }
+ },
+ "ciclo": [
+  {
+   "nome": {
+    "pt": "Observar",
+    "en": "Observe"
+   },
+   "desc": {
+    "pt": "A tarefa e o que a câmera mostra de fato.",
+    "en": "The task and what the camera really shows."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Prever",
+    "en": "Predict"
+   },
+   "desc": {
+    "pt": "Onde o método vai falhar.",
+    "en": "Where the method will fail."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Programar",
+    "en": "Code"
+   },
+   "desc": {
+    "pt": "Ou ajustar uma etapa por vez.",
+    "en": "Or adjust one stage at a time."
+   }
+  },
+  {
+   "nome": {
+    "pt": "Rodar",
+    "en": "Run"
+   },
+   "desc": {
+    "pt": "Gravar e achar o erro: visão ou controle?",
+    "en": "Record and find the error: vision or control?"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Variar",
+    "en": "Vary"
+   },
+   "desc": {
+    "pt": "Outra luz, outro piso e uma parada segura.",
+    "en": "Another light, another floor and a safe stop."
+   }
+  }
+ ],
+ "missao_demo": {
+  "titulo": {
+   "pt": "A trilha que sumiu ao meio-dia",
+   "en": "The trail that vanished at noon"
+  },
+  "cena": {
+   "pt": "O robô segue uma linha escura no chão claro. De manhã acerta sempre. Ao meio-dia, para no lugar e diz que não há linha. O programa chama de linha todo pixel com valor abaixo de 128.",
+   "en": "The robot follows a dark line on a light floor. In the morning it always gets it right. At noon, it stops and says there is no line. The program calls any pixel with a value below 128 a line."
+  },
+  "acao": {
+   "pt": "Você olha o visor do robô em vez da cena, descarta o remendo de trocar o número e cria um limiar que acompanha a luz.",
+   "en": "You look at the robot’s viewer instead of the scene, rule out the patch of changing the number and create a threshold that follows the light."
+  },
+  "criterio": {
+   "pt": "O método passa em luzes que você não viu, o robô para quando não tem certeza e você explica por que um número fixo não servia.",
+   "en": "The method passes under lights you haven’t seen, the robot stops when it isn’t sure and you explain why a fixed number wouldn’t do."
+  },
+  "transferencia": {
+   "pt": "Uma sombra cobre metade da imagem, e a média da imagem inteira também falha. É hora de olhar vizinhanças menores, como faz o limiar adaptativo do OpenCV, ou usar outra característica.",
+   "en": "A shadow covers half the image, and the average of the whole image fails too. It is time to look at smaller neighborhoods, as OpenCV’s adaptive threshold does, or to use another feature."
+  }
+ },
+ "personagens_titulo": {
+  "pt": "Quem está na oficina",
+  "en": "Who is at the workshop"
+ },
+ "personagens": [
+  {
+   "nome": "Dragonfly",
+   "arte": "p-dragonfly",
+   "cor": "#b02a1c",
+   "papel": {
+    "pt": "Guia · libélula",
+    "en": "Guide · dragonfly"
+   },
+   "desc": {
+    "pt": "Tem quatro asas de lata, olhos enormes e uma chave de corda nas costas. Vê quase em volta de si mesma e ainda pergunta: e se a luz mudar?",
+    "en": "She has four tin wings, huge eyes and a wind-up key on her back. She sees almost all the way around and still asks: what if the light changes?"
+   }
+  },
+  {
+   "nome": "Zeca Besouro",
+   "arte": "p-zeca",
+   "cor": "#b02a1c",
+   "papel": {
+    "pt": "Mecânico · besouro",
+    "en": "Mechanic · beetle"
+   },
+   "desc": {
+    "pt": "Pesado e paciente, só acredita em medida repetida.",
+    "en": "Heavy and patient, he only believes a measurement that has been repeated."
+   }
+  },
+  {
+   "nome": "Pirilampa",
+   "arte": "p-pirilampa",
+   "cor": "#b02a1c",
+   "papel": {
+    "pt": "Aprendiz · joaninha",
+    "en": "Apprentice · ladybug"
+   },
+   "desc": {
+    "pt": "Quer usar rede neural para tudo. Às vezes tem razão, e às vezes uma média resolve.",
+    "en": "She wants to use a neural network for everything. Sometimes she is right, and sometimes an average will do."
+   }
+  }
+ ],
+ "projeto": {
+  "titulo": {
+   "pt": "O jardim desconhecido",
+   "en": "The unknown garden"
+  },
+  "texto": {
+   "pt": "Você programa um robô simulado para entregar uma peça, vistoriar plantas ou encontrar um objeto. Entrega visão, controle, plano de caminho, o registro das execuções e três falhas estudadas. A avaliação usa um jardim que você nunca viu, e uma extensão opcional leva a ideia para o ROS 2.",
+   "en": "You program a simulated robot to deliver a part, inspect plants or find an object. You deliver vision, control, a path plan, the log of every run and three failures you studied. The evaluation uses a garden you have never seen, and an optional extension takes the idea to ROS 2."
+  }
+ },
+ "rubrica": [
+  {
+   "nome": {
+    "pt": "Visão",
+    "en": "Vision"
+   },
+   "ev": {
+    "pt": "Avaliada com medida.",
+    "en": "Evaluated with a measure."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Movimento",
+    "en": "Motion"
+   },
+   "ev": {
+    "pt": "Controle, localização e caminho.",
+    "en": "Control, localization and path."
+   },
+   "peso": 30
+  },
+  {
+   "nome": {
+    "pt": "Resistência",
+    "en": "Robustness"
+   },
+   "ev": {
+    "pt": "Condições novas e parada segura.",
+    "en": "New conditions and a safe stop."
+   },
+   "peso": 25
+  },
+  {
+   "nome": {
+    "pt": "Análise",
+    "en": "Analysis"
+   },
+   "ev": {
+    "pt": "Falhas, privacidade e clareza.",
+    "en": "Failures, privacy and clarity."
+   },
+   "peso": 15
+  }
+ ],
+ "rubrica_nota": {
+  "pt": "Proposta de certificado: missões essenciais dos 12 mundos e projeto com pelo menos 75% na rubrica. É um certificado de conclusão de curso livre.",
+  "en": "Proposed certificate: the essential missions of all 12 worlds and a project with at least 75% on the rubric. It is a free-course completion certificate."
+ },
+ "principios_titulo": {
+  "pt": "Você vê a flor, o robô vê números",
+  "en": "You see the flower, the robot sees numbers"
+ },
+ "principios": [
+  {
+   "t": {
+    "pt": "O visor ao lado da cena",
+    "en": "The viewer next to the scene"
+   },
+   "d": {
+    "pt": "Você compara o que os olhos mostram com o que a câmera entrega ao programa.",
+    "en": "You compare what your eyes show with what the camera gives the program."
+   }
+  },
+  {
+   "t": {
+    "pt": "Mudar a luz antes de comemorar",
+    "en": "Change the light before celebrating"
+   },
+   "d": {
+    "pt": "Todo método é testado em condições que ficaram guardadas.",
+    "en": "Every method is tested in conditions that were set aside."
+   }
+  },
+  {
+   "t": {
+    "pt": "Na dúvida, parar",
+    "en": "When in doubt, stop"
+   },
+   "d": {
+    "pt": "Um robô que não tem certeza diminui, para e avisa. Isso vale nota.",
+    "en": "A robot that isn’t sure slows down, stops and says so. That counts toward the grade."
+   }
+  },
+  {
+   "t": {
+    "pt": "Caderno no Google Colab",
+    "en": "Google Colab notebook"
+   },
+   "d": {
+    "pt": "O mundo 5 termina com um caderno que roda um detector de verdade, YOLO ou RF-DETR. É um complemento: missões e certificado não dependem dele.",
+    "en": "World 5 ends with a notebook that runs a real detector, YOLO or RF-DETR. It is an extra: missions and the certificate don’t depend on it."
+   }
+  }
+ ],
+ "enquanto": {
+  "slug": "firefly-ino",
+  "nome": "Firefly.ino",
+  "texto": {
+   "pt": "O Firefly.ino já está no ar e é gratuito: aprenda Arduino, sensores e motores, a parte do robô que se pega com a mão.",
+   "en": "Firefly.ino is already live and free: learn Arduino, sensors and motors, the part of the robot you can hold in your hand."
+  }
+ },
+ "aviso_rodape": {
+  "pt": "A libélula de verdade intercepta presas em pleno voo, e os olhos ocupam quase toda a cabeça.",
+  "en": "Real dragonflies intercept prey in mid-flight, and their eyes take up almost the whole head."
+ },
+ "atos": [
+  {
+   "nome": {
+    "pt": "Olho",
+    "en": "Eye"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Nome",
+    "en": "Name"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Corda",
+    "en": "Wind-Up"
+   }
+  },
+  {
+   "nome": {
+    "pt": "Jardim",
+    "en": "Garden"
+   }
+  }
+ ],
+ "mundos": [
+  {
+   "n": 1,
+   "nome": "Tin Eye",
+   "nome_pt": "Olho de lata",
+   "ato": 1,
+   "comp": {
+    "pt": "Pixel, matriz, canais de cor, resolução e quadros por segundo, com OpenCV",
+    "en": "Pixels, matrices, color channels, resolution and frames per second, with OpenCV"
+   },
+   "missao": {
+    "pt": "Descobrir o que o primeiro robô vê de uma flor.",
+    "en": "Find out what the first robot sees of a flower."
+   },
+   "sabe": {
+    "pt": "Prever o valor de um pixel e achar o lugar dele na matriz.",
+    "en": "Predict a pixel’s value and find its place in the matrix."
+   }
+  },
+  {
+   "n": 2,
+   "nome": "Polish",
+   "nome_pt": "Polimento",
+   "ato": 1,
+   "comp": {
+    "pt": "Brilho, contraste, ruído, filtros, espaços de cor, limiar fixo, de Otsu e adaptativo",
+    "en": "Brightness, contrast, noise, filters, color spaces, fixed, Otsu and adaptive thresholds"
+   },
+   "missao": {
+    "pt": "Manter a trilha visível do amanhecer ao meio-dia.",
+    "en": "Keep the trail visible from dawn to noon."
+   },
+   "sabe": {
+    "pt": "Passar nas condições de luz que ficaram guardadas.",
+    "en": "Pass under the light conditions that were set aside."
+   }
+  },
+  {
+   "n": 3,
+   "nome": "Edges",
+   "nome_pt": "Bordas",
+   "ato": 1,
+   "comp": {
+    "pt": "Bordas com Canny, contornos, áreas, formas, medidas e operações morfológicas",
+    "en": "Edges with Canny, contours, areas, shapes, measurements and morphological operations"
+   },
+   "missao": {
+    "pt": "Contar parafusos encostados uns nos outros.",
+    "en": "Count screws that touch each other."
+   },
+   "sabe": {
+    "pt": "Medir o erro da contagem e explicar um caso difícil.",
+    "en": "Measure the counting error and explain a hard case."
+   }
+  },
+  {
+   "n": 4,
+   "nome": "Lens",
+   "nome_pt": "Lente",
+   "ato": 1,
+   "comp": {
+    "pt": "Câmera, perspectiva, distorção, calibração, distância e visão estéreo",
+    "en": "Camera, perspective, distortion, calibration, distance and stereo vision"
+   },
+   "missao": {
+    "pt": "Dizer a que distância está a pedra.",
+    "en": "Say how far away the stone is."
+   },
+   "sabe": {
+    "pt": "Dar a distância com unidade e margem de erro.",
+    "en": "Give the distance with a unit and a margin of error."
+   }
+  },
+  {
+   "n": 5,
+   "nome": "Labels",
+   "nome_pt": "Etiquetas",
+   "ato": 2,
+   "comp": {
+    "pt": "Detecção de objetos com YOLO e RF-DETR, IoU, NMS, confiança, precisão, revocação e mAP",
+    "en": "Object detection with YOLO and RF-DETR, IoU, NMS, confidence, precision, recall and mAP"
+   },
+   "missao": {
+    "pt": "Separar joaninha de botão vermelho.",
+    "en": "Tell a ladybug from a red button."
+   },
+   "sabe": {
+    "pt": "Escolher o limiar pelo custo de cada erro e conferir a licença do modelo.",
+    "en": "Choose the threshold by the cost of each error and check the model’s license."
+   }
+  },
+  {
+   "n": 6,
+   "nome": "Thread",
+   "nome_pt": "Fio",
+   "ato": 2,
+   "comp": {
+    "pt": "Rastreamento de objetos, movimento entre quadros, oclusão e identidade trocada",
+    "en": "Object tracking, motion between frames, occlusion and swapped identities"
+   },
+   "missao": {
+    "pt": "Seguir uma formiga que passa atrás de uma folha.",
+    "en": "Follow an ant that walks behind a leaf."
+   },
+   "sabe": {
+    "pt": "Manter a identidade ou declarar que ela se perdeu.",
+    "en": "Keep the identity or state that it was lost."
+   }
+  },
+  {
+   "n": 7,
+   "nome": "Key",
+   "nome_pt": "Chave",
+   "ato": 3,
+   "comp": {
+    "pt": "Motores, rodas, odometria, controle PID (proporcional, integral e derivativo) e atraso",
+    "en": "Motors, wheels, odometry, PID control (proportional, integral and derivative) and delay"
+   },
+   "missao": {
+    "pt": "Seguir a trilha sem ziguezague.",
+    "en": "Follow the trail without zigzagging."
+   },
+   "sabe": {
+    "pt": "Reduzir a oscilação e explicar o efeito do atraso.",
+    "en": "Reduce the wobble and explain the effect of delay."
+   }
+  },
+  {
+   "n": 8,
+   "nome": "Whisker",
+   "nome_pt": "Antena",
+   "ato": 3,
+   "comp": {
+    "pt": "Sensores de distância e de inércia, ruído, fusão de sensores e filtro de Kalman",
+    "en": "Distance and inertial sensors, noise, sensor fusion and Kalman filter"
+   },
+   "missao": {
+    "pt": "Andar em linha reta quando um sensor mente.",
+    "en": "Go straight when a sensor lies."
+   },
+   "sabe": {
+    "pt": "Combinar os sensores e errar menos que cada um sozinho.",
+    "en": "Combine the sensors and err less than each one alone."
+   }
+  },
+  {
+   "n": 9,
+   "nome": "Garden Map",
+   "nome_pt": "Mapa do jardim",
+   "ato": 3,
+   "comp": {
+    "pt": "Mapa e localização (SLAM em conceito), busca de caminho com A*, desvio e retorno",
+    "en": "Mapping and localization (SLAM as a concept), pathfinding with A*, avoidance and return"
+   },
+   "missao": {
+    "pt": "Voltar à oficina por um caminho novo.",
+    "en": "Return to the workshop by a new path."
+   },
+   "sabe": {
+    "pt": "Achar um caminho válido e refazê-lo quando algo muda.",
+    "en": "Find a valid path and replan it when something changes."
+   }
+  },
+  {
+   "n": 10,
+   "nome": "Daydream",
+   "nome_pt": "Devaneio",
+   "ato": 4,
+   "comp": {
+    "pt": "Simulação e mundo real, variação de cenário, modelos que preveem o próximo estado",
+    "en": "Simulation and the real world, scenario variation, models that predict the next state"
+   },
+   "missao": {
+    "pt": "Treinar na mesa e funcionar no jardim.",
+    "en": "Train on the table and work in the garden."
+   },
+   "sabe": {
+    "pt": "Medir a diferença entre a simulação e a realidade.",
+    "en": "Measure the gap between simulation and reality."
+   }
+  },
+  {
+   "n": 11,
+   "nome": "Open Air",
+   "nome_pt": "Ar livre",
+   "ato": 4,
+   "comp": {
+    "pt": "Drones: altitude, vento, bateria e regras; privacidade, viés, uso aceitável e parada segura",
+    "en": "Drones: altitude, wind, battery and rules; privacy, bias, acceptable use and safe stop"
+   },
+   "missao": {
+    "pt": "Planejar uma vistoria do telhado sem filmar o vizinho.",
+    "en": "Plan a roof inspection without filming the neighbor."
+   },
+   "sabe": {
+    "pt": "Citar a regra e a data dela, com plano de falha e de privacidade.",
+    "en": "Cite the rule and its date, with a failure plan and a privacy plan."
+   }
+  },
+  {
+   "n": 12,
+   "nome": "Flight Home",
+   "nome_pt": "Volta para casa",
+   "ato": 4,
+   "comp": {
+    "pt": "Projeto final: um robô que vê, decide e se move em um lugar novo",
+    "en": "Final project: a robot that sees, decides and moves in a new place"
+   },
+   "missao": {
+    "pt": "Atravessar um jardim que você nunca viu.",
+    "en": "Cross a garden you have never seen."
+   },
+   "sabe": {
+    "pt": "Mostrar o desempenho em condições variadas, as falhas e a parada segura.",
+    "en": "Show performance under varied conditions, the failures and the safe stop."
+   }
+  }
+ ],
+ "pergunta": {
+  "tipo": "rodadas",
+  "rodadas": [
+   {
+    "arte": "leitura-1",
+    "arte_fim": "leitura-1b",
+    "situacao": {
+     "pt": "De manhã, a linha vale perto de 60 e o chão, 180. Ao meio-dia, com mais luz, a linha passa a 190 e o chão a 250.",
+     "en": "In the morning, the line is close to 60 and the floor, 180. At noon, with more light, the line goes to 190 and the floor to 250."
+    },
+    "situacao_fim": {
+     "pt": "O olho humano ainda vê a linha. No visor do robô, nenhum pixel fica abaixo de 128.",
+     "en": "The human eye can still see the line. In the robot’s viewer, no pixel is below 128."
+    },
+    "pergunta": {
+     "pt": "Com o limiar em 128, quanta linha o robô acha ao meio-dia?",
+     "en": "With the threshold at 128, how much line does the robot find at noon?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "A linha inteira, como de manhã",
+       "en": "The whole line, as in the morning"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Compare 190 com 128. Ele só chama de linha o que está abaixo.",
+       "en": "Compare 190 with 128. It only calls a line what is below."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Metade da linha",
+       "en": "Half of the line"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "A linha toda ficou perto de 190. Nenhuma parte dela está abaixo de 128.",
+       "en": "The whole line went to about 190. No part of it is below 128."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Nenhuma",
+       "en": "None"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Para ele, a linha deixou de existir.",
+       "en": "That’s it. As far as it can tell, the line no longer exists."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-2",
+    "arte_fim": "leitura-2b",
+    "situacao": {
+     "pt": "Pirilampa propõe: “é só trocar o limiar para 200!”. Ao meio-dia funciona, porque 190 fica abaixo e 250 fica acima.",
+     "en": "Pirilampa suggests: “just change the threshold to 200!” At noon it works, because 190 is below and 250 is above."
+    },
+    "situacao_fim": {
+     "pt": "De manhã, o chão vale 180, que também está abaixo de 200. O remendo só mudou a hora do defeito.",
+     "en": "In the morning, the floor is 180, which is also below 200. The patch only changed the time of the failure."
+    },
+    "pergunta": {
+     "pt": "E o que acontece de manhã com o limiar em 200?",
+     "en": "And what happens in the morning with the threshold at 200?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "O chão inteiro vira linha",
+       "en": "The whole floor becomes a line"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. 60 e 180 estão os dois abaixo de 200.",
+       "en": "That’s it. 60 and 180 are both below 200."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Continua funcionando",
+       "en": "It keeps working"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Compare o chão da manhã, 180, com o novo limiar.",
+       "en": "Compare the morning floor, 180, with the new threshold."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A linha some, como ao meio-dia",
+       "en": "The line vanishes, as at noon"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "A linha vale 60 e continua abaixo de 200. O problema é o chão.",
+       "en": "The line is 60 and is still below 200. The problem is the floor."
+      }
+     }
+    ]
+   },
+   {
+    "arte": "leitura-3",
+    "arte_fim": "leitura-3b",
+    "situacao": {
+     "pt": "128 falha ao meio-dia, e 200 falha de manhã. A luz muda os dois valores juntos.",
+     "en": "128 fails at noon, and 200 fails in the morning. Light changes both values together."
+    },
+    "situacao_fim": {
+     "pt": "A média fica entre a linha e o chão nas duas horas: 140 de manhã e 230 ao meio-dia.",
+     "en": "The average sits between line and floor at both times: 140 in the morning and 230 at noon."
+    },
+    "pergunta": {
+     "pt": "Qual limiar funciona nas duas horas?",
+     "en": "Which threshold works at both times?"
+    },
+    "opcoes": [
+     {
+      "texto": {
+       "pt": "Um número entre 128 e 200",
+       "en": "A number between 128 and 200"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Precisaria ficar acima de 190 ao meio-dia e abaixo de 180 de manhã. Esse número não existe.",
+       "en": "It would have to be above 190 at noon and below 180 in the morning. That number doesn’t exist."
+      }
+     },
+     {
+      "texto": {
+       "pt": "A média dos pixels da região",
+       "en": "The average of the pixels in the region"
+      },
+      "certa": true,
+      "porque": {
+       "pt": "Isso. Ela sobe e desce com a luz.",
+       "en": "That’s it. It goes up and down with the light."
+      }
+     },
+     {
+      "texto": {
+       "pt": "Uma rede neural bem treinada",
+       "en": "A well-trained neural network"
+      },
+      "certa": false,
+      "porque": {
+       "pt": "Talvez resolvesse, com muito mais custo. Antes, tente uma conta simples.",
+       "en": "It might work, at a much higher cost. Try a simple calculation first."
+      }
+     }
+    ]
+   }
+  ],
+  "nome_rodada": {
+   "pt": "Etapa",
+   "en": "Step"
+  },
+  "errado": {
+   "pt": "Ainda não. Leia o motivo e tente outra.",
+   "en": "Not yet. Read why and try another."
+  },
+  "amigo": "p-zeca",
+  "aviso": {
+   "pt": "O visor do robô",
+   "en": "The robot’s viewer"
+  },
+  "convite": {
+   "pt": "O robô segue a trilha de manhã e se perde ao meio-dia. Olhe o que ele vê e conserte o olho.",
+   "en": "The robot follows the trail in the morning and gets lost at noon. Look at what it sees and fix its eye."
+  },
+  "comeco": {
+   "pt": "E se a luz mudar?",
+   "en": "What if the light changes?"
+  },
+  "certo": {
+   "pt": "Boa! Olhe o visor.",
+   "en": "Nice! Look at the viewer."
+  },
+  "acabou": {
+   "pt": "Pronto: de manhã e ao meio-dia, a mesma trilha.",
+   "en": "Done: morning and noon, the same trail."
+  },
+  "fim": {
+   "titulo": {
+    "pt": "Trilha encontrada",
+    "en": "Trail found"
+   },
+   "texto": {
+    "pt": "Você olhou os números, descartou o remendo e usou uma referência que acompanha a luz. No jogo, você também decide quando o robô deve parar.",
+    "en": "You looked at the numbers, ruled out the patch and used a reference that follows the light. In the game, you also decide when the robot should stop."
+   }
+  }
+ },
+ "mvp": {
+  "texto": {
+   "pt": "O primeiro recorte traz os mundos 1 a 4 e a pista de seguir linha.",
+   "en": "The first slice brings worlds 1 to 4 and the line-following track."
+  },
+  "mundos": [
+   "Tin Eye",
+   "Polish",
+   "Edges",
+   "Lens"
+  ]
+ }
+}
